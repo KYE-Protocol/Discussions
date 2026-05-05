@@ -15,7 +15,7 @@ Welcome. This repository is the public forum for the **KYE Protocol™** communi
 
 ## Scope of this forum
 
-KYE Protocol™ is a public *vocabulary and contract* layer. The patent-track *mechanism* designs (decision algorithms, hash-chain construction, cascade ordering, attenuation propagation) are intentionally **not published** and are out of scope for public discussion. Stick to:
+KYE Protocol™ is a public *vocabulary and contract* layer. The patent-track *mechanism* designs are **intentional placeholders pre-filing** and are **not disclosed publicly** to preserve patent novelty — they are out of scope for public discussion. Stick to:
 
 - Public vocabulary terms (entity types, lifecycle states, decision codes, signal types, obligations, stop conditions, reason codes)
 - The KYE™ URN format (`kye:<class>:<trust-domain>:<subclass>:<local>`)
